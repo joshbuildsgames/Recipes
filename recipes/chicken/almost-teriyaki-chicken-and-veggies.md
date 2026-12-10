@@ -47,6 +47,9 @@ Phase 2, slow cooker or Dutch oven recipe.
 
 ## Notes
 
+- **Double the sauce.** We like it with twice the coconut aminos, honey, ginger, garlic
+  and vinegar — and tripling it is not too much, especially if you are serving it over
+  rice, which soaks up everything. The chicken and broccoli amounts stay the same.
 - Recipe makes 6 servings.
 - **Updated macros with ½ cup jasmine rice per serving:** ~375 calories, ~28g carbohydrates.
 - This version replaces traditional teriyaki sauce with coconut aminos, keeping the dish
