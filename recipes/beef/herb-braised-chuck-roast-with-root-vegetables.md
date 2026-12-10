@@ -56,6 +56,11 @@ Phase 2, slow cooker or Dutch oven recipe.
 
 ## Notes
 
+- **Trim the chuck well, and know that the macros assume you did.** Chuck is a fatty cut.
+  Cut off the thick outer fat and any large pockets you can reach before it goes in. The
+  485 cal / 20g fat figure here is for a trimmed roast; Don's Slow Cooker Guide lists the
+  same recipe at 445 cal for an aggressively trimmed one. An untrimmed roast will run
+  meaningfully higher than either.
 - Recipe makes 8 servings.
 - This recipe uses minimally processed ingredients and slow cooking to support digestion.
   It's a hearty, anti-inflammatory meal that's ideal for batch cooking and fully

@@ -21,7 +21,7 @@ Phase 2, slow cooker or Dutch oven recipe.
 
 ## Ingredients
 
-- 2 lbs boneless, skinless chicken thighs
+- 2 lbs boneless, skinless chicken thighs (or breasts — see notes)
 - ½ cup coconut aminos
 - 1 tbsp raw honey
 - 1 tsp garlic powder
@@ -50,6 +50,11 @@ Phase 2, slow cooker or Dutch oven recipe.
 - **Double the sauce.** We like it with twice the coconut aminos, honey, ginger, garlic
   and vinegar — and tripling it is not too much, especially if you are serving it over
   rice, which soaks up everything. The chicken and broccoli amounts stay the same.
+- **Thighs or breasts.** This version uses thighs, which is where the 11g of fat per
+  serving comes from. Don's Slow Cooker Guide makes the same dish with breasts and splits
+  it 5 ways: 275 cal / 42g protein / 12g carbs / 5g fat. Swap freely — thighs are more
+  forgiving over a long cook and stay juicier, breasts are the leaner, higher-protein
+  option.
 - Recipe makes 6 servings.
 - **Updated macros with ½ cup jasmine rice per serving:** ~375 calories, ~28g carbohydrates.
 - This version replaces traditional teriyaki sauce with coconut aminos, keeping the dish
